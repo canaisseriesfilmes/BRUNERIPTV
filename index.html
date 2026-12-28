@@ -34,7 +34,7 @@
             <p class="hero-lede">Tenha entretenimento para todos os momentos, com planos flexíveis, teste grátis e atendimento direto pelo WhatsApp.</p>
             <div class="hero-actions">
               <a class="button button-primary button-large" data-whatsapp href="https://wa.me/554791497242" target="_blank" rel="noreferrer">
-                Quero saber mais <span class="button-arrow" aria-hidden="true">↗</span>
+                Quero saber mais <span class="button-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M5 19 19 5M8 5h11v11" /></svg></span>
               </a>
             </div>
           </div>
@@ -55,6 +55,10 @@
             </div>
             <p>Selecione o número de telas e fale com a BRUNER para conhecer as opções disponíveis para você.</p>
           </div>
+          <a class="plans-test-cta" data-whatsapp data-message="Olá! Tenho interesse no teste grátis de 4 horas da IPTV BRUNER. Pode me enviar as instruções?" href="https://wa.me/554791497242" target="_blank" rel="noreferrer">
+            <span><small>EXPERIMENTE ANTES DE ESCOLHER</small><strong>Teste grátis de 4 horas</strong></span>
+            <span class="plans-test-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M5 19 19 5M8 5h11v11" /></svg></span>
+          </a>
           <div class="plan-group" id="one-screen">
             <div class="group-heading"><div><span class="screen-count">01</span><h3>1 tela</h3></div><span class="group-caption">Para assistir do seu jeito</span></div>
             <div class="plans-grid" id="plans-one"></div>
@@ -257,6 +261,24 @@ button { font: inherit; }
 .price small { margin-top: 7px; margin-right: 3px; font-size: 10px; font-weight: 700; }
 .price strong { font-size: clamp(30px, 3vw, 40px); letter-spacing: -.08em; }
 .price sup { margin-top: 3px; font-size: 17px; font-weight: 700; }
+
+.plans-test-cta { display: flex; align-items: center; gap: 15px; width: fit-content; margin-top: 35px; padding: 14px 18px; border: 1px solid rgba(22,214,208,.48); background: linear-gradient(100deg, rgba(22,214,208,.18), rgba(22,214,208,.05)); color: var(--text); box-shadow: 0 10px 30px rgba(0,0,0,.2); transition: transform .25s ease, border-color .25s ease, background .25s ease; }
+.plans-test-cta:hover { transform: translateY(-3px); border-color: var(--cyan); background: linear-gradient(100deg, rgba(22,214,208,.3), rgba(22,214,208,.08)); }
+.plans-test-icon { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--cyan); color: var(--ink); font-size: 15px; }
+.plans-test-cta small, .plans-test-cta strong { display: block; }.plans-test-cta small { color: var(--cyan); font-family: var(--mono); font-size: 8px; letter-spacing: .1em; }.plans-test-cta strong { margin-top: 4px; font-size: 14px; letter-spacing: -.02em; }.plans-test-arrow { margin-left: 18px; color: var(--cyan); font-size: 21px; }
+@media (max-width: 720px) { .plans-test-cta { width: 100%; margin-top: 28px; }.plans-test-arrow { margin-left: auto; } }
+
+/* CTA de teste: faixa larga, limpa e sem ícones decorativos */
+.plans-test-cta { width: 100%; min-height: 78px; margin-top: 35px; padding: 18px 25px; justify-content: space-between; border-radius: 2px; }
+.plans-test-cta small { font-size: 9px; }
+.plans-test-cta strong { font-size: 17px; }
+.plans-test-icon { display: none; }
+.plans-test-arrow { display: grid; place-items: center; width: 38px; height: 38px; margin-left: auto; border: 1px solid rgba(22,214,208,.55); color: var(--cyan); }
+.plans-test-arrow svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: square; stroke-linejoin: miter; }
+@media (max-width: 720px) { .plans-test-cta { min-height: 76px; padding: 17px 18px; }.plans-test-arrow { margin-left: 20px; } }
+
+.button-arrow { display: inline-grid; place-items: center; width: 20px; height: 20px; }
+.button-arrow svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: square; stroke-linejoin: miter; }
 
 </style>
 <script>
